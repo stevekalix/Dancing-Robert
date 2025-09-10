@@ -1,0 +1,215 @@
+
+#main1{
+    background-color: aqua;
+    width:70%;
+    margin:10%;
+    border: 10px black solid;
+
+}
+#text{
+    font-size:50px;
+    margin-left: 600px;
+}
+
+#main{
+    margin-top:200px ;
+    display: flexbox;
+    align-items: center;
+    justify-content: center;
+    margin-left:600px;
+}
+#one{
+    width: 300px;
+    height: 200px;
+    background-color:rgb(8, 8, 5);
+     padding-top:50px;
+    border-radius: 20px 20px 20px 20px;
+ transform-origin:bottom center;
+    animation: head 2s linear infinite; 
+}
+#head{
+    display: flex;
+    flex-direction:row;
+    justify-content: space-around;
+}
+@keyframes head {
+    0%{
+        transform:rotate(0deg);
+    }
+    25%{
+        transform: rotate(15deg);
+    }
+    50%{
+        transform: rotate(0deg);
+    }
+    75%{
+        transform: rotate(-15deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+
+}
+.Eye1{
+    border: 2px solid white;
+    width: 60px;
+    height: 26px;
+    border-radius: 20px 0px 20px 0;
+    background-color:white;
+
+}
+.Eye2{
+    border: 2px solid white;
+    width: 60px;
+    height: 26px;
+    border-radius: 0px 20px 0px 20px;
+     background-color:white
+
+}
+
+.mouth{
+    border: 2px solid white;
+    width: 70px;
+    height: 26px;
+    border: radius 10px;
+    margin-top:60px;
+    margin-left:115px;
+    background-color: white;
+    border-radius:4px;
+}
+#center{
+    width: 420px;
+    height: 400px;
+    margin-top:1px;
+    margin-left:540px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+}
+.hand1{
+    width:40px;
+    height: 430px;
+    background-color:black;
+    border-radius:10px 10px 0px 0px ;
+     transform-origin:top;
+    animation: hand1 2s infinite ease-in-out;
+}
+@keyframes hand1 {
+    0% {
+        transform: rotate(-30deg);
+    }
+    50% {
+        transform: rotate(30deg);
+    }
+    100% {
+        transform: rotate(-30deg);
+    }
+}
+
+.hand2{
+      width:40px;
+    height: 430px;
+    background-color:black;
+    border-radius:10px 10px 0px 0px ;
+    transform-origin: top;
+    animation: hand2 2s infinite;
+
+}
+@keyframes hand2{
+    0%{
+        transform: rotate(30deg);
+    }
+    50%{
+          transform: rotate(-40deg);
+
+    }
+    100%{
+         transform: rotate(30deg);
+
+    }
+}
+
+
+.body{
+    width: 300px;
+    height: 400px;
+    background-color:black;
+    border-radius:10px 10px 0px 0px ;
+    animation: body 1s linear infinite;
+}
+@keyframes body{
+    from{
+        transform: rotate(360deg);
+    }
+    to{
+        transform: rotate(0deg);
+    }
+}
+
+#lower{
+      width: 420px;
+    height: 400px;
+    margin-left:540px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    margin-top:1px;
+}
+
+#leg1{
+    height:400px;
+    width:50px;
+    background-color: black;
+    transform-origin:top;
+    animation: leg1 2s infinite;
+}
+@keyframes leg1{
+   50%{
+        transform:rotate(30deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+
+#leg2{
+    height:400px;
+    width:50px;
+    background-color:black;
+    transform-origin: top;
+     animation: leg2 2s infinite;
+
+}
+@keyframes leg2{
+   50%{
+        transform:rotate(-30deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+
+
+.leg11{
+    height: 50px;
+    width: 100px;
+    background-color:black;
+    border-radius: 0px 60px 0px 0px;
+}
+
+.leg22{
+      height: 50px;
+    width: 100px;
+    background-color:black;
+     border-radius: 0px 60px 0px 0px;
+
+}
+#lower1{
+    width: 420px;
+    height: 400px;
+    margin-left:560px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    margin-top:1px;
+}
